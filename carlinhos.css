@@ -1,0 +1,47 @@
+body
+{
+    background-color: rgb(16, 44, 71);
+    color: rgb(228, 240, 240);
+}
+
+header
+{
+    text-align: center;
+    background-color: black;
+    padding: 50px;
+}
+
+header img
+{
+    width: 25%;
+}
+
+
+img
+{
+    width: 70%;
+}
+
+section
+{
+    border: 2px solid rgb(228, 240, 240);
+    border-radius: 10px;
+    margin: 30px;
+    margin-left: 300px;
+    margin-right: 300px ;
+    padding: 30px;
+}
+
+.itens
+{
+    display: flex;
+    justify-self:center;
+    text-align: center;
+}
+
+footer
+{
+    text-align: center  ;
+}
+
+
